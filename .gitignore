@@ -3,3 +3,6 @@ dist
 .firebase
 .wrangler
 *.log
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
